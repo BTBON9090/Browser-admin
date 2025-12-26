@@ -3,6 +3,7 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import './i18n'; // <--- 关键：引入这一行，启动国际化
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
